@@ -12,9 +12,11 @@ Alcuni campi in grigio non sono modificabili dall'utente come ad esempio la data
 <img width="527" alt="image" src="https://user-images.githubusercontent.com/114227551/197154950-66cb8778-1a88-4f96-85ce-766bcd4090ba.png">
 
 Di seguito cliccando su prosegui siamo su dati contratto secondo pagina , qui abbiamo la data di decorrenza e la data di scadenza e il tipo di frazionamento che si può scegliere se annuale o semestrale. Possiamo anche controllare in fondo il codice utente e l'intermediario per cui si opera.
+<img width="555" alt="image" src="https://user-images.githubusercontent.com/114227551/197163588-e12a835d-bd2d-476c-b5f4-4064d5fe5e99.png">
+
 Di seguito sulla terza pagina abbiamo invece i dati anagrafici del proprietario del veicolo è possibile in accordo con il cliente modificare alcuni campi quali dati di nascita o partita iva o codice fiscale se risultano non corretti.
 Su questa pagina troviamo altre informazioni da inserire quali indirizzo di domicilio o di residenza.
-Una volta inserite tutte queste informazioni in fondo alla pagina bisogna scaricare il modulo della privacy da dare al cliente e da inserire nell'apposita casella . Alla fine su dati contatto bisogna inserire l'email perché il preventivo sarà inviato all'indirizzo indicato.
+Una volta inserite tutte queste informazioni in fondo alla pagina bisogna inserire l'email perché il preventivo sarà inviato all'indirizzo indicato.
 
 Nel passaggio successivo andiamo invece ad inserire le garanzie richieste dal cliente. Cliccando rca auto dobbiamo inserire il massimale la tipologia di guida e uso del veicolo. Le altre informazioni in grigio come già detto non sono modificabili. Si può inserire anche assistenza base o varie assistenze richieste dal cliente.
 La pagina successiva abbiamo il questionario che è obbligatorio, questo deve essere compilato in base alle indicazioni del cliente. Una volta compilato il questionario bisogna stampare e una volta che il cliente ha firmato il questionario bisogna inserire nell'apposita cartella.
