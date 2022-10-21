@@ -26,6 +26,6 @@ Nel passaggio successivo andiamo invece ad inserire le garanzie richieste dal cl
 Procedendo avanti abbiamo lo sconto del cliente , nel caso in cui è idoneo allo sconto possiamo inserire lo scontistica e cliccare sul ricalcolo.
 <img width="647" alt="image" src="https://user-images.githubusercontent.com/114227551/197165761-9d2b752b-3b64-4a07-b6fa-f99c9d92947b.png">
 
-L'ultima pagina abbiamo il riepilogo , dopo aver controllato che tutti i dati sono giusti e in accordo con il cliente possiamo procedere alla quotazione alla fine bisogna aggiungere i documenti richiesti quali libretto e carta d'identità .
-Una volta fatto questo si può salvere la quotazionee  si può cliccare su emetti polizza.
+L'ultima pagina abbiamo il riepilogo , dopo aver controllato che tutti i dati sono giusti e in accordo con il cliente possiamo procedere alla quotazione alla fine bisogna aggiungere i documenti richiesti quali libretto e carta d'identità. Una volta fatto questo si può salvare la quotazione e si può cliccare su emetti polizza.
+<img width="534" alt="image" src="https://user-images.githubusercontent.com/114227551/197166540-9d41c9c1-0f4d-4483-ab74-dc6c241d2ac1.png">
 
