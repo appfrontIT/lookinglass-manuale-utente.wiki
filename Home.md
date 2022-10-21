@@ -20,7 +20,10 @@ Una volta inserite tutte queste informazioni in fondo alla pagina bisogna inseri
 <img width="590" alt="image" src="https://user-images.githubusercontent.com/114227551/197164765-c9a9d186-8599-4348-8077-504bbee0214a.png">
 
 Nel passaggio successivo andiamo invece ad inserire le garanzie richieste dal cliente. Cliccando rca auto dobbiamo inserire il massimale la tipologia di guida e uso del veicolo. Le altre informazioni in grigio come già detto non sono modificabili. Si può inserire anche assistenza base o varie assistenze richieste dal cliente.
-La pagina successiva abbiamo il questionario che è obbligatorio, questo deve essere compilato in base alle indicazioni del cliente. Una volta compilato il questionario bisogna stampare e una volta che il cliente ha firmato il questionario bisogna inserire nell'apposita cartella.
+<img width="598" alt="image" src="https://user-images.githubusercontent.com/114227551/197165184-943db0d1-6520-4b66-8066-a6f6314aa257.png">
+
+
 Procedendo avanti abbiamo lo sconto del cliente , nel caso in cui è idoneo allo sconto possiamo inserire lo scontistica e cliccare sul ricalcolo.
+
 L'ultima pagina abbiamo il riepilogo , dopo aver controllato che tutti i dati sono giusti e in accordo con il cliente possiamo procedere alla quotazione che sarà mandato tramite email .Una volta emesso la quotazione e il cliente accetta si può cliccare su emetti polizza.
 
