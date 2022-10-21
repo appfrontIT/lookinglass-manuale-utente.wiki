@@ -17,6 +17,7 @@ Di seguito cliccando su prosegui siamo su dati contratto secondo pagina , qui ab
 Di seguito sulla terza pagina abbiamo invece i dati anagrafici del proprietario del veicolo è possibile in accordo con il cliente modificare alcuni campi quali dati di nascita o partita iva o codice fiscale se risultano non corretti.
 Su questa pagina troviamo altre informazioni da inserire quali indirizzo di domicilio o di residenza.
 Una volta inserite tutte queste informazioni in fondo alla pagina bisogna inserire l'email perché il preventivo sarà inviato all'indirizzo indicato.
+<img width="590" alt="image" src="https://user-images.githubusercontent.com/114227551/197164765-c9a9d186-8599-4348-8077-504bbee0214a.png">
 
 Nel passaggio successivo andiamo invece ad inserire le garanzie richieste dal cliente. Cliccando rca auto dobbiamo inserire il massimale la tipologia di guida e uso del veicolo. Le altre informazioni in grigio come già detto non sono modificabili. Si può inserire anche assistenza base o varie assistenze richieste dal cliente.
 La pagina successiva abbiamo il questionario che è obbligatorio, questo deve essere compilato in base alle indicazioni del cliente. Una volta compilato il questionario bisogna stampare e una volta che il cliente ha firmato il questionario bisogna inserire nell'apposita cartella.
