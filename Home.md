@@ -1,10 +1,10 @@
 # Tutorial Preventivo
 ## Come emettere un preventivo?
-Vi consiglio prima di emettere un qualsiasi preventivo di utilizzare come prova la piattaforma [https://devlg.ipagency.it/dashboard](https://devlg.ipagency.it/dashboard) 
-* Una volta cliccato il link , dovete cliccare su emetti polizza 
+Prima di emettere un preventivo, vi suggeriamo di utilizzare la piattaforma di test per fare delle prove. [https://devlg.ipagency.it/dashboard](https://devlg.ipagency.it/dashboard) 
+Una volta effettuato l'accesso al portale, navigando sulla pagina main (_aggiungi foto dashboard con evidenziato il bottone per andare sulla main_) si potrà procedere all'emissione andando sul comando di "Emetti Polizza" 
 <img width="308" alt="image" src="https://user-images.githubusercontent.com/114227551/196972302-ea5b9c26-2c8b-46b2-83e1-f9cc4e60269d.png">
 
-La prima operazione da fare è inserire la targa dove in automatico ottenete tutte le informazioni della polizza come il codice fiscale. Se abbiamo necessità di inserire targa d'epoca o rimorchi potete ricorrere al tasto di aiuto cliccando il punto interrogativo su targa polizza? <img width="630" alt="image" src="https://user-images.githubusercontent.com/114227551/197150183-4845e31d-6785-489d-b081-1e0dc34e02f7.png">
+La procedura prevede sette passaggi. Nella prima schermata, la prima operazione da fare è inserire la targa del veicolo da assicurare. In automatico verranno scaricate da ANIA tutte le informazioni inerenti la targa inserita, come ad esempio il codice fiscale. Se abbiamo necessità di inserire targa d'epoca o rimorchi potete ricorrere al tasto di aiuto cliccando il punto interrogativo su targa polizza? <img width="630" alt="image" src="https://user-images.githubusercontent.com/114227551/197150183-4845e31d-6785-489d-b081-1e0dc34e02f7.png">
 
 Una volta inserita la targa , abbiamo la necessità di inserire il modello della macchina e l'allestimento.
 Alcuni campi in grigio non sono modificabili dall'utente come ad esempio la data immatricolazione o data di acquisto. 
