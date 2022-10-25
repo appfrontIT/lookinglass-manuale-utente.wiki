@@ -17,3 +17,8 @@ In questo modo vi aprirà la vecchia polizza compilata con i sette passaggi non 
 
 Cliccando l'ultima pagina su riepilogo troviamo aggiungi documento inseriamo i documenti quali libretto e carta d'identità , in questo modo siamo pronti a stampare la polizza.
 Cliccando alla fine emissione polizza vi uscirà un messaggio verde dove dice che la polizza è stata emessa con successo.
+
+<img width="791" alt="image" src="https://user-images.githubusercontent.com/114227551/197718417-82d76bf3-1f58-4636-be61-406056e14b72.png">
+
+Il passaggio successivo e trovare la nostra polizza emessa, cliccando sulla dashboard e cliccando su polizza troviamo la nostra polizza emessa.
+Possiamo trovare la nostra polizza emessa, cliccando invece sul simbolo dell'occhio troviamo tutti i dettagli inseriti inoltre possiamo stampare in pdf cliccando in fondo alla pagina stampa pdf.  
