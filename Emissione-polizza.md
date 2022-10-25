@@ -37,3 +37,5 @@ Procediamo a inserire che tipo di pagamento che ha effettuato il cliente se tram
 <img width="582" alt="image" src="https://user-images.githubusercontent.com/114227551/197725549-979d8be5-bcb2-45c9-aef6-f764b00be5aa.png">
 
 Una volta effettuato le modifiche possiamo ritornare nella pagina precedente dove possiamo controllare nella lista dei titoli , ora il titolo da creato sarà incassato.
+
+<img width="740" alt="image" src="https://user-images.githubusercontent.com/114227551/197727519-b13521ad-f7ce-4913-9987-9b02b8f31304.png">
