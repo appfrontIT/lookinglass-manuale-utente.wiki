@@ -12,3 +12,8 @@ Infatti abbiamo diverse opzioni quali "state" wip significa che la polizza creat
 Per trovare la nostra polizza possiamo risalire tramite diverse opzioni quali codice fiscale, targa , nome e cognome, intermediario.
 In questo caso inserisco la targa precedente come da esempio , una volta fatto questo passaggio dovete cliccare su agisci azione.
 In questo modo vi aprirà la vecchia polizza compilata con i sette passaggi non modificabili.
+
+<img width="862" alt="image" src="https://user-images.githubusercontent.com/114227551/197716681-97fc9628-0198-4c25-a614-11f3495e1acb.png">
+
+Cliccando l'ultima pagina su riepilogo troviamo aggiungi documento inseriamo i documenti quali libretto e carta d'identità , in questo modo siamo pronti a stampare la polizza.
+Cliccando alla fine emissione polizza vi uscirà un messaggio verde dove dice che la polizza è stata emessa con successo.
