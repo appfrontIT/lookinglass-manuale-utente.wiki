@@ -29,7 +29,10 @@ Una volta che la polizza è stata emessa possiamo controllare sui titoli.
 Possiamo controllare la nostra polizza dove troviamo il numero polizza , come possiamo vedere lo stato del titolo è creato.
 Ora andiamo ad agire cliccando su modifiche.
 
+<img width="861" alt="image" src="https://user-images.githubusercontent.com/114227551/197725153-14b4d41c-6a17-4a5e-9eac-44323445e608.png">
 
 Le uniche operazioni e modifiche che possiamo fare sul titolo è lo stato del titolo se il cliente ha effettuato il pagamento della polizza possiamo modificare il titolo mettendolo su incassato.
 Procediamo a inserire che tipo di pagamento bonifico , bancomat ecc...
+
+
 Una volta effettuato le modifiche possiamo ritornare nella pagina precedente dove possiamo controllare nella lista dei titoli , ora il titolo da creato sarà incassato.
