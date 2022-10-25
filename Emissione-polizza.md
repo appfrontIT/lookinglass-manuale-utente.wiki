@@ -22,3 +22,14 @@ Cliccando alla fine emissione polizza vi uscirà un messaggio verde dove dice ch
 
 Il passaggio successivo e trovare la nostra polizza emessa, cliccando sulla dashboard e cliccando su polizza troviamo la nostra polizza emessa.
 Possiamo trovare la nostra polizza emessa, cliccando invece sul simbolo dell'occhio troviamo tutti i dettagli inseriti inoltre possiamo stampare in pdf cliccando in fondo alla pagina stampa pdf.  
+
+<img width="955" alt="image" src="https://user-images.githubusercontent.com/114227551/197721137-cc6e037d-cef8-490a-a1a8-4d94493eb424.png">
+
+Una volta che la polizza è stata emessa possiamo controllare sui titoli.
+Possiamo controllare la nostra polizza dove troviamo il numero polizza , come possiamo vedere lo stato del titolo è creato.
+Ora andiamo ad agire cliccando su modifiche.
+
+
+Le uniche operazioni e modifiche che possiamo fare sul titolo è lo stato del titolo se il cliente ha effettuato il pagamento della polizza possiamo modificare il titolo mettendolo su incassato.
+Procediamo a inserire che tipo di pagamento bonifico , bancomat ecc...
+Una volta effettuato le modifiche possiamo ritornare nella pagina precedente dove possiamo controllare nella lista dei titoli , ora il titolo da creato sarà incassato.
