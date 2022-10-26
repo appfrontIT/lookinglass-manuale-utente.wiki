@@ -12,4 +12,9 @@ In questo modo si apre la pagina con tutti i dettagli della polizza in fondo all
 
 <img width="524" alt="image" src="https://user-images.githubusercontent.com/114227551/197990916-4da965d9-80b1-4503-aed2-115cb99312db.png">
 
-Una cosa molto importante quando si va a cliccare il tasto cancella il sistema richiede di inserire il numero della polizza .
+Una cosa molto importante quando si va a cliccare il tasto cancella il sistema richiede di inserire il numero completo della polizza .
+
+<img width="511" alt="image" src="https://user-images.githubusercontent.com/114227551/197991369-7d7689ea-2d49-4efc-8b47-79fe47bc3095.png">
+
+Una volta cancellato la polizza , possiamo andare su titoli inserendo il numero della polizza possiamo selezionare stato titoli incassato. In questo modo è importante perché lo stato del titolo incassato viene scritto nel foglio cassa e trasferiti sul sistema Ania e vari servizi che abbiamo. Fatto questo devo presentare al cliente appendice di rimborso , quindi vado di nuovo su polizza inserisco il numero della polizza sul flitro cancelled.
+Possiamo in questo modo cliccare sul tasto guarda e se andiamo a controllare in fondo alla pagina ci sono i documenti di appendice , in questo modo cliccando sul link possiamo stampare e mandare direttamente al cliente
