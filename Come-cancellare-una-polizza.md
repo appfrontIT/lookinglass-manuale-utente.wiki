@@ -18,6 +18,7 @@ Una cosa molto importante quando si va a cliccare il tasto cancella il sistema r
 
 Una volta cancellato la polizza , possiamo andare su titoli inserendo il numero della polizza possiamo selezionare stato titoli incassato, la forma di pagamento e si va a salvare il titolo in fondo alla pagina. In questo modo è importante farlo perché lo stato del titolo incassato viene scritto nel foglio cassa e trasferiti sul sistema Ania e vari servizi che abbiamo.
 
+<img width="512" alt="image" src="https://user-images.githubusercontent.com/114227551/197997917-38e1e843-bc21-4f79-b4e9-0e41e40bb890.png">
 
 Fatto questo devo presentare al cliente appendice di rimborso , quindi vado di nuovo su polizza inserisco il numero della polizza sul flitro cancelled in questo modo clicchiamo sul tasto guarda
 
