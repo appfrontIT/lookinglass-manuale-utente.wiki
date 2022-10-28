@@ -24,5 +24,6 @@ Da ricordare che se uno di queste regole non viene rispettata lo sconto non si a
 
 Una volta fatto tutti questi passaggi e seguito le regole andiamo a inserire lo sconto , ricalcola e abbiamo lo sconto attivato che sarà in automatico calcolato sul preventivo.
 
+<img width="490" alt="image" src="https://user-images.githubusercontent.com/114227551/198551942-44b93017-4000-41f6-835c-36b27f967aba.png">
 
 
