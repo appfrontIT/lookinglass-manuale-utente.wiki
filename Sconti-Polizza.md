@@ -19,7 +19,10 @@ In particolare vi ricordiamo che gli sconti si attivano solo se tutte queste con
 
 Da ricordare che se uno di queste regole non viene rispettata lo sconto non si attiva. Per modifiche personalizzate a queste regole vi preghiamo di contattare IPA copiando il link del preventivo cosi in questo modo ipa vi aiuterà ad attivare lo sconto.
 
+<img width="366" alt="Immagine 2022-10-28 111136" src="https://user-images.githubusercontent.com/114227551/198551909-65dbc361-fb3b-4d89-97ea-705661069fa5.png">
 
 
 Una volta fatto tutti questi passaggi e seguito le regole andiamo a inserire lo sconto , ricalcola e abbiamo lo sconto attivato che sarà in automatico calcolato sul preventivo.
+
+
 
