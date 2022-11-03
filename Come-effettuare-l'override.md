@@ -16,5 +16,10 @@ Una volta copiato il nostro token andiamo ad aprire il nostro preventivo. Per av
 
 Ecco che ci apre il nostro token da inserire , lo incolliamo in questo modo siamo pronti per modificare il nostro preventivo.
 
+<img width="388" alt="image" src="https://user-images.githubusercontent.com/114227551/199700624-e8f37002-12a4-4601-af9d-f9d71054db89.png">
+
+Come possiamo vedere ora possiamo modificare diversi parametri che prima non si potevano modificare la data d'immatricolazione, data di acquisto, peso del veicolo in quintali oppure andando avanti si può modificare il codice fiscale.
+Con questo possiamo modificare qualsiasi parametro.
+
 
 
