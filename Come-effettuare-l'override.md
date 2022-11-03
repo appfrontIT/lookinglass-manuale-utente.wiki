@@ -8,4 +8,8 @@ Per prima cosa clicchiamo sul nostro avatar cliccando su il mio account .
 
 La cosa importante da fare e copiare il nostro secret token che ci verrà richiesto in seguito.
 
+<img width="371" alt="image" src="https://user-images.githubusercontent.com/114227551/199698452-d53c2012-9cab-4ec6-baa8-939cd23111e0.png">
+
+Una volta copiato il nostro token andiamo ad aprire il nostro preventivo. Per avviare override o fare la modifica del preventivo , bisogna cliccare 2 volte sul simbolo dallbog.
+
 
