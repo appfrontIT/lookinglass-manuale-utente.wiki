@@ -21,5 +21,4 @@ Ecco che ci apre il nostro token da inserire , lo incolliamo in questo modo siam
 Come possiamo vedere ora possiamo modificare diversi parametri che prima non si potevano modificare la data d'immatricolazione, data di acquisto, peso del veicolo in quintali oppure andando avanti si può modificare il codice fiscale.
 Con questo possiamo modificare qualsiasi parametro.
 
-
-
+<img width="356" alt="image" src="https://user-images.githubusercontent.com/114227551/199701360-87d21a57-9374-4ecc-aa5e-e557c58abec7.png">
