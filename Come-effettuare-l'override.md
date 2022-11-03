@@ -12,4 +12,9 @@ La cosa importante da fare e copiare il nostro secret token che ci verrà richie
 
 Una volta copiato il nostro token andiamo ad aprire il nostro preventivo. Per avviare override o fare la modifica del preventivo , bisogna cliccare 2 volte sul simbolo dallbog.
 
+<img width="338" alt="image" src="https://user-images.githubusercontent.com/114227551/199699533-bac4f349-0e73-4a2e-9473-0c32a64c2d42.png">
+
+Ecco che ci apre il nostro token da inserire , lo incolliamo in questo modo siamo pronti per modificare il nostro preventivo.
+
+
 
