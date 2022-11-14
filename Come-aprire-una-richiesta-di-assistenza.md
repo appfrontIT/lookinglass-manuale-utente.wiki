@@ -10,3 +10,6 @@ Una cosa molto importante e di inserire il link della pagina dove dà errore , c
 <img width="443" alt="Immagine 2022-11-14 114250" src="https://user-images.githubusercontent.com/114227551/201641493-e8d9ef39-7832-4d81-82c0-66bd58ce560a.png">
 
 Infine inseriamo una breve descrizione del problema, qualche screenshot di errore e mandate la richiesta .
+
+<img width="609" alt="image" src="https://user-images.githubusercontent.com/114227551/201641526-a16e0abe-9f22-46a9-be93-17eb07b910a5.png">
+
