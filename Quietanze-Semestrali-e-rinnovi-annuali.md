@@ -19,11 +19,19 @@ Andiamo in fondo alla pagina per stampare la quietanza e cosi la posso consegnar
 
 <img width="716" alt="Immagine 2022-11-16 151521" src="https://user-images.githubusercontent.com/114227551/202217739-7fe3646f-93e3-4818-8cec-85abbc55ccf3.png">
 
-Per vedere i rinnovi annuali clicco su polizze amarea
+INVECE Per vedere i rinnovi annuali clicco su polizze amarea
 
 <img width="371" alt="Immagine 2022-11-16 151853" src="https://user-images.githubusercontent.com/114227551/202221312-137ef7e6-a2bf-4045-a3cb-8cf8be04470e.png">
 
 Per vedere le polizze amarea si va a cliccare su quelle attive sul filtro in alto .
+
+<img width="641" alt="image" src="https://user-images.githubusercontent.com/114227551/202221722-8d69c376-2256-4ff1-be64-be1d01154998.png">
+
+Ecco che sono elencate tutte le polizze, cliccando su data di termine possiamo vedere le polizze di quella precisa data.
+Procediamo quindi con un nuovo preventivo, andiamo a cliccare su occhio andiamo a vedere la polizza e andiamo in fondo alla pagina per stamparla.
+Quindi possiamo emettere un nuovo preventivo cliccando su dashboard andiamo su emetti polizza e iniziamo a inserire i dati della polizza.
+
+
 
 
 
