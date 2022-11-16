@@ -9,6 +9,18 @@ Vostra email utente se diversa dall’email che utilizzate per scrivere al suppo
 
 Per quanto riguarda i rinnovi annuali, potete trovare l’elenco nella pagina Amarea Polizze (https://lookinglass.ipagency.it/dllbg/mtr/amarea-policy). Potete filtrare per “Data Termine” scegliendo le polizze ancora ATTIVE.Per i rinnovi annuali non viene ancora generata in automatico una proposta di rinnovo. Per cui sarà necessario fare un nuovo preventivo su Lookinglass.
 
+Quindi come incassare le quietanze semestrali? Si va sulla dashboard e si clicca titoli.
+Da come vediamo possiamo controllare tutti i titoli clicchiamo su operazione e clicchiamo quietanza(Semestrale).
+Si ricorda che i titoli si trovano solo quelli da incassare, ora possiamo filtrare la data di decorrenza con scadenza semestrale.
+Una volta applicato il filtro vediamo tutti i titoli della data che abbiamo inserito e per incassarlo vado su titolo e clicco su incassato e scegliamo la nostra forma di pagamento. 
+Alle 24:00 il titolo andrà in copertura su ania , vi ricordo che tutte le polizze che non hanno il titolo incassato hanno la secondo metà della polizza non ancora in copertura.
+Andiamo in fondo alla pagina per stampare la quietanza e cosi la posso consegnare al cliente in questo modo abbiamo abbiamo create una quietanza semestrale.
+Per vedere i rinnovi annuali si va su polizze amarea, per le polizze amarea si va a cliccare su quelle attive
+
+
+
+
+
 
 
  
