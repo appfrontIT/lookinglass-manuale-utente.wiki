@@ -12,6 +12,7 @@ Si ricorda che i titoli si trovano solo quelli da incassare, ora possiamo filtra
 
 Una volta applicato il filtro vediamo tutti i titoli della data che abbiamo inserito e per incassarlo vado su titolo e clicco su incassato e scegliamo la nostra forma di pagamento. 
 
+<img width="529" alt="Immagine 2022-11-16 151157" src="https://user-images.githubusercontent.com/114227551/202218590-f13c1c31-d432-47b0-9e91-f3fdeaccec88.png">
 
 Alle 24:00 il titolo andrà in copertura su ania , vi ricordo che tutte le polizze che non hanno il titolo incassato hanno la secondo metà della polizza non ancora in copertura.
 Andiamo in fondo alla pagina per stampare la quietanza e cosi la posso consegnare al cliente in questo modo abbiamo abbiamo create una quietanza semestrale.
