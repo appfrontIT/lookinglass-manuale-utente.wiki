@@ -19,7 +19,13 @@ Andiamo in fondo alla pagina per stampare la quietanza e cosi la posso consegnar
 
 <img width="716" alt="Immagine 2022-11-16 151521" src="https://user-images.githubusercontent.com/114227551/202217739-7fe3646f-93e3-4818-8cec-85abbc55ccf3.png">
 
-Per vedere i rinnovi annuali clicco su polizze amarea , per vedere le polizze amarea si va a cliccare su quelle attive sul filtro in alto .
+Per vedere i rinnovi annuali clicco su polizze amarea
+
+<img width="371" alt="Immagine 2022-11-16 151853" src="https://user-images.githubusercontent.com/114227551/202221312-137ef7e6-a2bf-4045-a3cb-8cf8be04470e.png">
+
+Per vedere le polizze amarea si va a cliccare su quelle attive sul filtro in alto .
+
+
 
 
 
