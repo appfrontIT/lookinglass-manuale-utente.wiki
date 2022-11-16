@@ -1,6 +1,6 @@
 # Quietanze Semestrali e rinnovi annuali
-Da oggi potete vedere nella pagina titoli https://lookinglass.ipagency.it/dllbg/mtr/titoli anche i titoli con operazione “Quietanza” semestrale ancora da incassare.E’ possibile filtrare la vista per “Data Decorrenza” in modo da avere l’elenco dei titoli in scadenza per quell’intervallo di date. 
-All’interno di ogni titolo è possibile scaricare la quietanza semestrale ed effettuare l’incasso.Potreste incontrare ancora delle piccole anomalie che andremo a risolvere nel corso della settimana. Per piacere continuate a segnalarle su lookinglass-help@ipagency.it oppure usando il tasto HELP sul portale. 
+Da oggi potete vedere nella pagina titoli https://lookinglass.ipagency.it/dllbg/mtr/titoli anche i titoli con operazione “Quietanza” semestrale ancora da incassare. 
+All’interno di ogni titolo è possibile scaricare la quietanza semestrale ed effettuare l’incasso.
 Quindi come incassare le quietanze semestrali? Si va sulla dashboard e si clicca titoli.
 
 <img width="269" alt="image" src="https://user-images.githubusercontent.com/114227551/202207959-1aed0114-ca84-4c25-9f62-db31b7c1c0e9.png">
@@ -31,6 +31,13 @@ Ecco che sono elencate tutte le polizze, cliccando su data di termine possiamo v
 Procediamo quindi con un nuovo preventivo, andiamo a cliccare su occhio andiamo a vedere la polizza e andiamo in fondo alla pagina per stamparla.
 Quindi possiamo emettere un nuovo preventivo cliccando su dashboard andiamo su emetti polizza e iniziamo a inserire i dati della polizza.
 
+<img width="446" alt="image" src="https://user-images.githubusercontent.com/114227551/202224011-a9817687-da75-47c8-9295-d0e01a3fec6d.png">
+
+Potreste incontrare ancora delle piccole anomalie che andremo a risolvere nel corso della settimana. Per piacere continuate a segnalarle su [lookinglass-help@ipagency.it](mailto:lookinglass-help@ipagency.it) oppure usando il tasto HELP sul portale. 
+
+Vi ricordo di inserire sempre:
+riferimento l’indirizzo della pagina dove avete il problema (facendo copia e incolla dalla barra indirizzi).
+Vostra email utente se diversa dall’email che utilizzate per scrivere al supporto
 
 
 
