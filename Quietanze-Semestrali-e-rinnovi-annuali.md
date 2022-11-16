@@ -11,8 +11,13 @@ Si ricorda che i titoli si trovano solo quelli da incassare, ora possiamo filtra
 <img width="389" alt="Immagine 2022-11-16 150950" src="https://user-images.githubusercontent.com/114227551/202213590-b9ed5e42-3c4b-4e57-b605-198eff8a8f0a.png">
 
 Una volta applicato il filtro vediamo tutti i titoli della data che abbiamo inserito e per incassarlo vado su titolo e clicco su incassato e scegliamo la nostra forma di pagamento. 
+
+
 Alle 24:00 il titolo andrà in copertura su ania , vi ricordo che tutte le polizze che non hanno il titolo incassato hanno la secondo metà della polizza non ancora in copertura.
 Andiamo in fondo alla pagina per stampare la quietanza e cosi la posso consegnare al cliente in questo modo abbiamo abbiamo create una quietanza semestrale.
+
+<img width="716" alt="Immagine 2022-11-16 151521" src="https://user-images.githubusercontent.com/114227551/202217739-7fe3646f-93e3-4818-8cec-85abbc55ccf3.png">
+
 Per vedere i rinnovi annuali si va su polizze amarea, per le polizze amarea si va a cliccare su quelle attive
 
 
